@@ -59,9 +59,6 @@ def train_and_save_model():
 
     knn.fit(X, y)
 
-    # ------------------------------------------------------------------
-    # 5. Save trained model
-    # ------------------------------------------------------------------
     model_artifact = {
         "knn": knn,
         "embedder_name": "all-MiniLM-L6-v2"
